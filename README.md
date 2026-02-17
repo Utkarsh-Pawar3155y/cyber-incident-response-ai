@@ -348,6 +348,13 @@ python scripts/verify_offline.py --monitor 30
 
 ## 11. Appendices
 
+Note- Due to GitHub file size limitations, the original .parquet log files used in this project are not included in this repository.
+The dataset used for development and testing is based on the CIC-IDS2017 intrusion detection dataset, which contains simulated network traffic including:
+1. DDoS attacks
+2. Port Scanning behavior
+3. Benign background traffic
+4. These .parquet files are large and exceed GitHub’s file size limits.
+
 Appendix A — Runbook (setup summary)
 
 1. Install Python deps:
