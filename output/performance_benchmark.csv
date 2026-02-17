@@ -1,0 +1,2 @@
+initial_memory_mb,step1_load_time_sec,step1_memory_mb,step1_rows_processed,step1_throughput_rows_per_sec,step2_anomaly_time_sec,step2_memory_mb,step2_anomalies_detected,step2_throughput_rows_per_sec,step3_ueba_time_sec,step3_memory_mb,step3_incidents_created,step4_ranking_time_sec,step4_memory_mb,step4_critical_incidents,final_memory_mb,total_memory_used_mb,total_pipeline_time_sec,total_throughput_rows_per_sec,workload_reduction_percent
+80.01953125,0.25,12.66,799617,3226912.63,1.2,105.88,340622,666871.49,0.01,0.26,2,0.01,0.01,2,199.01,118.99,1.47,543957.14,99.9997

@@ -1,0 +1,3 @@
+attack_type,alert_count,anomaly_hits,high_severity_hits,burst_hits,behavior_risk,anomaly_confidence,confidence_band,fidelity_score,priority
+DDOS,221100,221100,221100,221100,CRITICAL,100,HIGH,80,CRITICAL
+PORTSCAN,119522,119522,119522,119522,CRITICAL,100,HIGH,80,CRITICAL

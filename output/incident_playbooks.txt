@@ -1,0 +1,225 @@
+=== INCIDENT: DDOS ===
+**Incident Response Playbook - DDOS**
+
+**Objective:** Contain the Distributed Denial of Service (DDOS) attack and prevent further impact to bank's online services.
+
+**Timeframe:**
+
+* Initial Response Time: < 5 minutes
+* Containment Time: 15 minutes
+* Escalation Time: 30 minutes
+* Resolution Time: 2 hours
+
+**Stakeholders:**
+
+* Incident Manager (IM)
+* Security Operations Center (SOC) Team
+* Network Operations Center (NOC) Team
+* IT and Infrastructure Teams
+* Business Continuity Planning (BCP) Team
+
+**Step-by-Step Response Plan:**
+
+1. **Initial Response (< 5 minutes)**
+
+a. IM receives alert notification from SOC.
+
+b. IM verifies the incident meets criteria for CRITICAL priority (221,100 alert volume).
+
+c. IM immediately notifies the NOC and SOC teams via phone or messaging platform.
+
+d. IM assigns a unique incident ID and logs the incident in the bank's Incident Management System (IMS).
+2. **Containment (0-15 minutes)**
+
+a. SOC Team activates automated containment measures:
+
+i. Blocking suspicious IP addresses at the firewall.
+ii. Rate-limiting traffic to prevent further amplification.
+
+b. NOC Team confirms network monitoring and logging tools are capturing relevant data.
+
+c. IM reviews incident status with SOC and NOC teams to ensure containment efforts are effective.
+3. **Escalation (15-30 minutes)**
+
+a. IM escalates the incident to IT and Infrastructure Teams for further assistance:
+
+i. Network engineers review network topology and traffic patterns.
+ii. System administrators investigate affected systems and applications.
+
+b. BCP Team is notified in case business continuity planning is required.
+
+c. IM updates IMS with incident status and escalation details.
+4. **Resolution (30-120 minutes)**
+
+a. SOC Team works with IT and Infrastructure Teams to:
+
+i. Identify and isolate affected systems or services.
+ii. Implement additional containment measures as necessary.
+
+b. NOC Team continues monitoring and logging traffic patterns.
+
+c. IM reviews incident resolution progress with SOC, NOC, and IT/Infrastructure teams.
+
+d. Once the incident is resolved, IM updates IMS with final incident details and closes the incident ticket.
+
+**Key Takeaways:**
+
+* Timely response to contain and mitigate the DDOS attack.
+* Collaboration among stakeholders ensures effective containment and resolution.
+* Continuous monitoring and logging of traffic patterns during and after the incident.
+* Incident Management System (IMS) tracking and reporting for auditing and compliance purposes.
+
+======================================================================
+PLAYBOOK JUSTIFICATION (Audit Trail)
+======================================================================
+
+WHY THIS RESPONSE:
+- Alert volume: 221,100 alerts (significantly above baseline)
+- Fidelity score: 80/100 (high confidence)
+- Anomaly confidence: 100% (confirmed by ML + temporal analysis)
+- Behavior risk: CRITICAL (UEBA correlation)
+- Priority: CRITICAL (requires immediate containment + escalate)
+
+DECISION AUTHORITY:
+- Execution Mode: AUTO
+- Confidence Threshold: 100% (>= 90% = AUTO, >= 70% = RECOMMEND, < 70% = ADVISORY)
+- Approval Required: No (auto-execute safe actions)
+
+COMPLIANCE NOTES:
+- All actions are non-destructive and reversible
+- Complete audit trail maintained
+- Regulatory reporting requirements included
+- Customer impact assessment required before execution
+
+======================================================================
+
+
+=== INCIDENT: PORTSCAN ===
+**Portscan Incident Response Playbook**
+
+**Incident Overview**
+-------------------
+
+* Type: Portscan
+* Alert Volume: 119,522
+* Priority: CRITICAL
+* Fidelity Score: 80/100
+* Confidence: 100%
+
+**Action Tier:** IMMEDIATE CONTAINMENT + ESCALATE
+
+**Response Time:** Immediate (< 5 minutes)
+
+**Execution Mode:** AUTO
+
+**Step-by-Step Response Plan**
+
+**Step 1: Initial Confirmation (T+0-2 minutes)**
+
+1. Upon receipt of the alert, immediately review the incident details to confirm the severity and scope.
+2. Verify that the alert is not a false positive or a known good traffic pattern.
+
+**Stakeholders Involved:**
+
+* Incident Response Team Lead
+* SOC Analysts (on-duty team)
+
+**Step 2: Containment (T+2-5 minutes)**
+
+1. Implement immediate containment measures to prevent further exploitation:
+	* Block the identified ports at the perimeter firewall.
+	* Configure IDS/IPS to block traffic on those ports.
+	* Disable any unnecessary services or protocols.
+2. Document the containment actions in the incident response log.
+
+**Stakeholders Involved:**
+
+* Incident Response Team Lead
+* SOC Analysts (on-duty team)
+* Network Operations Center (NOC) Engineer
+
+**Step 3: Escalation and Investigation (T+5-15 minutes)**
+
+1. Escalate the incident to the bank's Cybersecurity Operations Center (CSOC) and alert the Incident Response Team Lead.
+2. Conduct a preliminary investigation:
+	* Review network logs and traffic patterns for potential indicators of compromise (IOCs).
+	* Analyze system and application logs for unusual activity.
+3. Identify potential affected systems, applications, or data.
+
+**Stakeholders Involved:**
+
+* CSOC
+* Incident Response Team Lead
+* SOC Analysts (on-duty team)
+* NOC Engineer
+
+**Step 4: Mitigation (T+15-30 minutes)**
+
+1. Implement additional mitigation measures to prevent further exploitation:
+	* Isolate affected systems or applications from the network.
+	* Configure web application firewalls (WAFs) and intrusion prevention systems (IPS).
+	* Update software and firmware to patch vulnerabilities.
+2. Document the mitigation actions in the incident response log.
+
+**Stakeholders Involved:**
+
+* CSOC
+* Incident Response Team Lead
+* SOC Analysts (on-duty team)
+* NOC Engineer
+
+**Step 5: Remediation (T+30 minutes onward)**
+
+1. Develop a remediation plan to address the root cause:
+	* Identify and patch vulnerabilities.
+	* Update software and firmware.
+	* Reconfigure services or protocols as needed.
+2. Implement the remediation plan, monitoring system logs for effectiveness.
+
+**Stakeholders Involved:**
+
+* CSOC
+* Incident Response Team Lead
+* SOC Analysts (on-duty team)
+* NOC Engineer
+
+**Step 6: Post-Incident Activities (T+1 hour onward)**
+
+1. Conduct a thorough post-incident analysis:
+	* Review logs and IOCs.
+	* Analyze incident root cause and impact.
+2. Document lessons learned and update incident response procedures.
+
+**Stakeholders Involved:**
+
+* CSOC
+* Incident Response Team Lead
+* SOC Analysts (on-duty team)
+
+By following this playbook, the bank's SOC can quickly respond to a portscan incident, contain the attack, and prevent further exploitation. This ensures the continued security and integrity of the bank's systems and data.
+
+======================================================================
+PLAYBOOK JUSTIFICATION (Audit Trail)
+======================================================================
+
+WHY THIS RESPONSE:
+- Alert volume: 119,522 alerts (significantly above baseline)
+- Fidelity score: 80/100 (high confidence)
+- Anomaly confidence: 100% (confirmed by ML + temporal analysis)
+- Behavior risk: CRITICAL (UEBA correlation)
+- Priority: CRITICAL (requires immediate containment + escalate)
+
+DECISION AUTHORITY:
+- Execution Mode: AUTO
+- Confidence Threshold: 100% (>= 90% = AUTO, >= 70% = RECOMMEND, < 70% = ADVISORY)
+- Approval Required: No (auto-execute safe actions)
+
+COMPLIANCE NOTES:
+- All actions are non-destructive and reversible
+- Complete audit trail maintained
+- Regulatory reporting requirements included
+- Customer impact assessment required before execution
+
+======================================================================
+
+
